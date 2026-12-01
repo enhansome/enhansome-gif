@@ -19,7 +19,7 @@
             "open_issues": 38,
             "owner": "ImageOptim",
             "repo": "gifski",
-            "stars": 5721,
+            "stars": 5723,
             "topics": [
               "gif",
               "gif-animation",
@@ -458,7 +458,7 @@
                 "open_issues": 32,
                 "owner": "koral--",
                 "repo": "android-gif-drawable",
-                "stars": 9641,
+                "stars": 9640,
                 "topics": [
                   "android",
                   "animated-gifs",
@@ -832,7 +832,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:10:59.366Z",
+    "last_updated": "2026-12-01T03:37:39.633Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome GIF resources.",
@@ -844,7 +844,7 @@
       "open_issues": 19,
       "owner": "davisonio",
       "repo": "awesome-gif",
-      "stars": 703,
+      "stars": 704,
       "topics": [
         "awesome",
         "awesome-list",
